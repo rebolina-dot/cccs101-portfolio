@@ -3,67 +3,136 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Rex Bolina's projects and learning artifacts for CCCS 101.">
+    <meta name="description" content="Rex Bolina's CCCS 101 artifact gallery: computational thinking, systems, networking, and cybersecurity work.">
     <title>Projects | Rex Bolina</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
+
 <header class="site-header">
     <div class="logo"><a href="index.html">RB<span>•</span>Portfolio</a></div>
     <nav class="main-nav" aria-label="Main navigation">
-        <ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="projects.html" class="active" aria-current="page">Projects</a></li><li><a href="domains.html">Domains</a></li><li><a href="reflections.html">Reflections</a></li><li><a href="contact.html">Contact</a></li></ul>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+            <li><a href="domains.html">Domains</a></li>
+            <li><a href="reflections.html">Reflections</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
     </nav>
 </header>
+
 <main id="main-content" class="container">
     <section class="page-hero">
-        <p class="eyebrow">Projects & artifacts</p>
-        <h1>What I made and what I learned.</h1>
-        <p>These learning artifacts show how I apply computational thinking to problems, systems, and responsible technology.</p>
+        <p class="eyebrow">Artifact gallery</p>
+        <h1>Projects and course evidence</h1>
+        <p>Below are selected artifacts that demonstrate my learning in computational thinking, computer systems, networking, cybersecurity, and responsible technology.</p>
     </section>
 
-    <section class="project-group">
-        <h2>Featured artifacts</h2>
+    <section id="computational-thinking" class="project-group">
+        <p class="eyebrow">Section 1</p>
+        <h2>Computational Thinking</h2>
         <div class="cards-grid">
             <article class="card">
-                <p class="artifact-meta">Laboratory Exercise • Pseudocode</p>
-                <h3>Payroll Computation Logic</h3>
-                <figure><img src="assets/images/payroll-flowchart.webp" alt="Payroll computation flowchart artifact" width="800" height="450"><figcaption>Visual representation of a payroll sequence.</figcaption></figure>
-                <p><strong>What I did:</strong> Used a flowchart to organize inputs and calculations for gross pay, deductions, and net pay.</p>
-                <p><strong>What I learned:</strong> Computation is not only about formulas; the order of steps determines whether the result is correct.</p>
+                <p class="artifact-meta">Laboratory Exercise • Flowchart • Sequence and selection</p>
+                <h3>Payroll Computation Flowchart</h3>
+                <figure>
+                    <img src="assets/images/payroll-flowchart.webp" alt="Flowchart showing payroll inputs, gross pay calculation, deductions, net pay calculation, and displayed result" width="800" height="450">
+                    <figcaption>A visual algorithm for computing gross pay and net pay.</figcaption>
+                </figure>
+                <p><strong>What I did:</strong> I converted a payroll problem into an ordered flowchart using input/output, processing, and decision steps.</p>
+                <p><strong>What I learned:</strong> The sequence of calculations matters; net pay must be computed after deductions are subtracted from gross pay.</p>
             </article>
+
             <article class="card">
-                <p class="artifact-meta">Algorithms • Decision Making</p>
-                <h3>Campus Commute Algorithm</h3>
+                <p class="artifact-meta">Algorithm Activity • Pseudocode • Decomposition</p>
+                <h3>Campus Commute Decision Algorithm</h3>
                 <pre><code>START
 INPUT minutesLeft, availableCash
 IF minutesLeft &lt; 15 AND availableCash &gt;= 40 THEN
-  DISPLAY "Ride a tricycle"
+    DISPLAY "Ride a tricycle"
 ELSE IF availableCash &gt;= 15 THEN
-  DISPLAY "Ride a jeepney"
+    DISPLAY "Ride a jeepney"
 ELSE
-  DISPLAY "Walk and leave earlier"
+    DISPLAY "Walk and leave earlier"
 END IF
 END</code></pre>
-                <p><strong>What I did:</strong> Wrote pseudocode that chooses a transport option based on time and money.</p>
-                <p><strong>What I learned:</strong> Conditions must be ordered logically. One misplaced decision can make a valid case unreachable.</p>
-            </article>
-            <article class="card">
-                <p class="artifact-meta">Cybersecurity • Responsible Use</p>
-                <h3>Personal Digital Safety Checklist</h3>
-                <p><strong>What I did:</strong> Reviewed simple habits for protecting accounts and identifying suspicious messages, links, and requests.</p>
-                <p><strong>What I learned:</strong> Strong passwords and multi-factor authentication are important, but careful judgment is also a key defense.</p>
-                <p><strong>Skills:</strong> Threat awareness, privacy, authentication, and verification.</p>
+                <p><strong>What I did:</strong> I wrote pseudocode that breaks a transport decision into inputs, conditions, and possible outputs.</p>
+                <p><strong>What I learned:</strong> Conditions must be in a logical order; if a broad condition appears first, a more specific case may become unreachable.</p>
             </article>
         </div>
     </section>
 
-    <section class="reflection feature-strip">
-        <p class="eyebrow">Next project</p>
-        <h2>A beginner-friendly web troubleshooting guide</h2>
-        <p>I plan to organize common HTML and CSS mistakes into a simple checklist: identify symptoms, check the source, test one change, and record the result.</p>
+    <section id="systems-cli" class="project-group">
+        <p class="eyebrow">Section 2</p>
+        <h2>Systems, Hardware, and Command-Line Work</h2>
+        <div class="cards-grid">
+            <article class="card">
+                <p class="artifact-meta">Command Line • Windows • System identification</p>
+                <h3>System and Network Command-Line Evidence</h3>
+                <figure>
+                    <img src="assets/images/command-line-evidence.svg" alt="Terminal evidence showing system information, ipconfig, ping, directory listing, and command prompts" width="800" height="450">
+                    <figcaption>Practice evidence for inspecting a system and testing local network connectivity.</figcaption>
+                </figure>
+                <p><strong>What I did:</strong> I identified operating-system details, displayed network configuration, tested the loopback address, and navigated directory information with commands.</p>
+                <p><strong>What I learned:</strong> Command-line tools reveal information efficiently and provide a systematic way to verify hardware, software, and network state.</p>
+            </article>
+
+            <article class="card">
+                <p class="artifact-meta">Data Representation • Binary • Hardware concepts</p>
+                <h3>From Binary to Human-Readable Data</h3>
+                <pre><code>ASCII:  H  E  L  L  O
+Binary: 01001000 01000101
+        01001100 01001100 01001111
+
+Decimal 65 = 01000001
+Decimal 66 = 01000010</code></pre>
+                <p><strong>What I did:</strong> I reviewed how text and numbers can be represented by bits and bytes and how processors interpret binary values.</p>
+                <p><strong>What I learned:</strong> Hardware works through binary patterns, while operating systems and applications convert those patterns into data users can understand.</p>
+            </article>
+        </div>
+    </section>
+
+    <section id="networking-security" class="project-group">
+        <p class="eyebrow">Section 3</p>
+        <h2>Networking and Cybersecurity</h2>
+        <div class="cards-grid">
+            <article class="card">
+                <p class="artifact-meta">Networking • Diagram • Layered protection</p>
+                <h3>Protected Network Connection</h3>
+                <figure>
+                    <img src="assets/images/network-security-evidence.svg" alt="Diagram of a laptop connected through a router and firewall to a secure service" width="800" height="450">
+                    <figcaption>A basic network path with a router and firewall defense point.</figcaption>
+                </figure>
+                <p><strong>What I did:</strong> I mapped a simple path from a laptop through a local router and firewall toward a secure service.</p>
+                <p><strong>What I learned:</strong> Network safety depends on multiple controls; a router, firewall, authentication, and software updates work together.</p>
+            </article>
+
+            <article class="card">
+                <p class="artifact-meta">Cybersecurity • Account protection • Responsible use</p>
+                <h3>Personal Digital Safety Checklist</h3>
+                <ol class="artifact-checklist">
+                    <li>Verify the sender before opening links or attachments.</li>
+                    <li>Use a unique, strong password for every important account.</li>
+                    <li>Enable multi-factor authentication where available.</li>
+                    <li>Keep devices, browsers, and applications updated.</li>
+                    <li>Back up important data and report suspicious activity.</li>
+                </ol>
+                <p><strong>What I did:</strong> I summarized practical account, device, and information-protection habits that users can apply daily.</p>
+                <p><strong>What I learned:</strong> Cybersecurity is partly technical, but careful judgment and consistent behavior are equally important.</p>
+            </article>
+        </div>
     </section>
 </main>
-<footer class="site-footer"><div><p>&copy; 2026 Rex Bolina | BSCS-1B</p><p>Camarines Sur Polytechnic Colleges</p></div><p>Built with semantic HTML5 and vanilla CSS.</p></footer>
+
+<footer class="site-footer">
+    <div>
+        <p>&copy; 2026 Rex Bolina | BSCS-1B</p>
+        <p>Camarines Sur Polytechnic Colleges, Nabua, Camarines Sur</p>
+    </div>
+    <p>Built with semantic HTML5 and vanilla CSS.</p>
+</footer>
 </body>
 </html>

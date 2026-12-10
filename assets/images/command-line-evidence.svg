@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-labelledby="title desc">
+  <title id="title">Command line evidence</title>
+  <desc id="desc">A terminal window showing system, directory, network configuration, and connectivity commands.</desc>
+  <rect width="800" height="450" rx="18" fill="#0f172a"/>
+  <rect x="18" y="18" width="764" height="414" rx="12" fill="#17213a" stroke="#64748b"/>
+  <circle cx="46" cy="46" r="7" fill="#ef4444"/><circle cx="70" cy="46" r="7" fill="#f59e0b"/><circle cx="94" cy="46" r="7" fill="#22c55e"/>
+  <g font-family="Consolas, monospace" font-size="21">
+    <text x="42" y="92" fill="#75d6c9">C:\Users\Rex&gt; systeminfo | findstr /C:"OS Name" /C:"OS Version"</text>
+    <text x="42" y="126" fill="#e2e8f0">OS Name: Microsoft Windows</text>
+    <text x="42" y="160" fill="#75d6c9">C:\Users\Rex&gt; ipconfig</text>
+    <text x="42" y="194" fill="#e2e8f0">IPv4 Address: 192.168.1.25</text>
+    <text x="42" y="228" fill="#75d6c9">C:\Users\Rex&gt; ping 127.0.0.1 -n 4</text>
+    <text x="42" y="262" fill="#e2e8f0">Reply from 127.0.0.1: time&lt;1ms</text>
+    <text x="42" y="296" fill="#75d6c9">C:\Users\Rex&gt; dir</text>
+    <text x="42" y="330" fill="#e2e8f0">portfolio  evidence  04/12/2026</text>
+    <text x="42" y="380" fill="#93c5fd">C:\Users\Rex&gt;_</text>
+  </g>
+</svg>
