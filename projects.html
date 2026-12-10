@@ -32,99 +32,324 @@
     </section>
 
     <section id="computational-thinking" class="project-group">
-        <p class="eyebrow">Section 1</p>
         <h2>Computational Thinking</h2>
         <div class="cards-grid">
             <article class="card">
                 <p class="artifact-meta">Laboratory Exercise • Flowchart • Sequence and selection</p>
-                <h3>Payroll Computation Flowchart</h3>
+                <h3>Student Latin Honors Eligibility Checker</h3>
                 <figure>
-                    <img src="assets/images/payroll-flowchart.webp" alt="Flowchart showing payroll inputs, gross pay calculation, deductions, net pay calculation, and displayed result" width="800" height="450">
-                    <figcaption>A visual algorithm for computing gross pay and net pay.</figcaption>
+                    <img src="assets/images/latin-honors-flowchart.jpg" alt="Flowchart showing inputs, processing, and decision steps for checking Latin honors eligibility" width="800" height="450">
+                    <figcaption>Learning Task 2 - Problem 2.</figcaption>
                 </figure>
-                <p><strong>What I did:</strong> I converted a payroll problem into an ordered flowchart using input/output, processing, and decision steps.</p>
-                <p><strong>What I learned:</strong> The sequence of calculations matters; net pay must be computed after deductions are subtracted from gross pay.</p>
+                <p><strong>What I did:</strong> I created a flowchart using input/output, processing, and decision steps.</p>
+                <p><strong>What I learned:</strong> Logical flow and decision-making are crucial for solving real-world problems efficiently.</p>
+                <div class="artifact-actions">
+                    <button type="button" class="artifact-action" data-dialog="honors-pseudocode">View pseuodocode</button>
+                    <button type="button" class="artifact-action artifact-action-secondary" data-dialog="honors-trace">Trace Table</button>
+                </div>
             </article>
 
             <article class="card">
-                <p class="artifact-meta">Algorithm Activity • Pseudocode • Decomposition</p>
-                <h3>Campus Commute Decision Algorithm</h3>
-                <pre><code>START
-INPUT minutesLeft, availableCash
-IF minutesLeft &lt; 15 AND availableCash &gt;= 40 THEN
-    DISPLAY "Ride a tricycle"
-ELSE IF availableCash &gt;= 15 THEN
-    DISPLAY "Ride a jeepney"
-ELSE
-    DISPLAY "Walk and leave earlier"
-END IF
-END</code></pre>
+                <p class="artifact-meta">Laboratory Exercise • Pseudocode • Control Structures</p>
+                <h3>Municipality Water Billing System</h3>
+                <figure>
+                    <img src="assets/images/water-billing-flowchart.jpg" alt="Flowchart showing inputs, processing, and decision steps for calculating water bills" width="800" height="450">
+                    <figcaption>Learning Task 3 - Problem 1.</figcaption>
+                </figure>
                 <p><strong>What I did:</strong> I wrote pseudocode that breaks a transport decision into inputs, conditions, and possible outputs.</p>
                 <p><strong>What I learned:</strong> Conditions must be in a logical order; if a broad condition appears first, a more specific case may become unreachable.</p>
+                <div class="artifact-actions">
+                    <button type="button" class="artifact-action" data-dialog="billing-pseudocode">View pseuodocode</button>
+                    <button type="button" class="artifact-action artifact-action-secondary" data-dialog="billing-trace">Trace Table</button>
+                </div>
+            </article>
+
+            <article class="card">
+                <p class="artifact-meta">Laboratory Exercise • Pseudocode • Nested Decisions</p>
+                <h3>12-Hour Water Level Warning System</h3>
+                <figure>
+                    <img src="assets/images/water-level-warning-flowchart.jpg" alt="Flowchart showing inputs, processing, and decision steps for the water level warning system" width="800" height="450">
+                    <figcaption>Learning Task 3 - Problem 2.</figcaption>
+                </figure>
+                <p><strong>What I did:</strong> I created a flowchart showing inputs, processing, and decision steps for the water level warning system.</p>
+                <p><strong>What I learned:</strong> Conditions must be in a logical order; if a broad condition appears first, a more specific case may become unreachable.</p>
+                <div class="artifact-actions">
+                    <button type="button" class="artifact-action" data-dialog="water-pseudocode">View pseuodocode</button>
+                    <button type="button" class="artifact-action artifact-action-secondary" data-dialog="water-trace">Trace Table</button>
+                </div>
             </article>
         </div>
     </section>
 
     <section id="systems-cli" class="project-group">
-        <p class="eyebrow">Section 2</p>
-        <h2>Systems, Hardware, and Command-Line Work</h2>
+        <h2>Systems and CLI</h2>
         <div class="cards-grid">
             <article class="card">
-                <p class="artifact-meta">Command Line • Windows • System identification</p>
-                <h3>System and Network Command-Line Evidence</h3>
-                <figure>
-                    <img src="assets/images/command-line-evidence.svg" alt="Terminal evidence showing system information, ipconfig, ping, directory listing, and command prompts" width="800" height="450">
-                    <figcaption>Practice evidence for inspecting a system and testing local network connectivity.</figcaption>
-                </figure>
-                <p><strong>What I did:</strong> I identified operating-system details, displayed network configuration, tested the loopback address, and navigated directory information with commands.</p>
-                <p><strong>What I learned:</strong> Command-line tools reveal information efficiently and provide a systematic way to verify hardware, software, and network state.</p>
+                <p class="artifact-meta">History • Computer Architecture</p>
+                <h2>Five Generations of Computer</h2>
+                <dl>
+                    <dt>First Generation</dt>
+                    <dd>Vacuum Tubes (1940s-1950s)</dd>
+                    <dt>Second Generation</dt>
+                    <dd>Transistors (1950s-1960s)</dd>
+                    <dt>Third Generation</dt>
+                    <dd>Integrated Circuits (1960s-1970s)</dd>
+                    <dt>Fourth Generation</dt>
+                    <dd>Microprocessors (1970s-1990s)</dd>
+                    <dt>Fifth Generation</dt>
+                    <dd>Artificial Intelligence (1990s-Present)</dd>
+                </dl>
+                <p><strong>What I did:</strong> I researched and presented the evolution of computers from the first generation to the fifth, highlighting key technological advances.</p>
+                <p><strong>What I learned:</strong> Each generation of computers brought significant improvements in performance, reliability, and functionality, driven by advances in semiconductor technology.</p>
             </article>
-
             <article class="card">
-                <p class="artifact-meta">Data Representation • Binary • Hardware concepts</p>
-                <h3>From Binary to Human-Readable Data</h3>
-                <pre><code>ASCII:  H  E  L  L  O
-Binary: 01001000 01000101
-        01001100 01001100 01001111
-
-Decimal 65 = 01000001
-Decimal 66 = 01000010</code></pre>
-                <p><strong>What I did:</strong> I reviewed how text and numbers can be represented by bits and bytes and how processors interpret binary values.</p>
-                <p><strong>What I learned:</strong> Hardware works through binary patterns, while operating systems and applications convert those patterns into data users can understand.</p>
+                <p class="artifact-meta">Moore's Law and integrated circuits</p>
+                <h3>Moore's Law and Integrated Circuits</h3>
+                <dt>Moore's Law</dt>
+                <dd>The number of transistors on a microchip would double approximately every two years.</dd>
+                <dt>Very Large Scale Integration (VLSI)</dt>
+                <dd>A method of integrating thousands of transistors onto a single chip.</dd><br>
+                <p><strong>What I did:</strong> I researched Moore's Law and its relationship to the development of integrated circuits.</p>
+                <p><strong>What I learned:</strong> Moore's Law predicted that the number of transistors on a microchip would double approximately every two years, leading to exponential growth in computing power.</p>
             </article>
+
         </div>
     </section>
 
     <section id="networking-security" class="project-group">
-        <p class="eyebrow">Section 3</p>
-        <h2>Networking and Cybersecurity</h2>
+        <h2>Networking &amp; Security</h2>
+        <p class="section-intro">This section brings together my learning from Weeks 7–8 in computer networking and cybersecurity, with emphasis on understanding core concepts and applying responsible digital practices.</p>
         <div class="cards-grid">
             <article class="card">
-                <p class="artifact-meta">Networking • Diagram • Layered protection</p>
-                <h3>Protected Network Connection</h3>
-                <figure>
-                    <img src="assets/images/network-security-evidence.svg" alt="Diagram of a laptop connected through a router and firewall to a secure service" width="800" height="450">
-                    <figcaption>A basic network path with a router and firewall defense point.</figcaption>
-                </figure>
-                <p><strong>What I did:</strong> I mapped a simple path from a laptop through a local router and firewall toward a secure service.</p>
-                <p><strong>What I learned:</strong> Network safety depends on multiple controls; a router, firewall, authentication, and software updates work together.</p>
+                <h3>1. Computer Networks and Web Communication</h3>
+                <p class="source-activity"><strong>Source Activity:</strong> Weeks 7–8 — Network Fundamentals and Web Basics | <strong>Type:</strong> Lesson-based summary | <strong>Skills:</strong> Understanding network structures and protocols</p>
+                <ul class="artifact-list">
+                    <li>Network scales and common topologies</li>
+                    <li>Transmission media and communication devices</li>
+                    <li>TCP/IP and layered network architecture</li>
+                    <li>TCP and UDP transport protocols</li>
+                    <li>IP addressing and DNS</li>
+                    <li>Client-to-server communication</li>
+                </ul>
+                <p><strong>What I did:</strong> I organized and compared how computers send information across local and global networks.</p>
+                <p><strong>What I learned:</strong> Network communication relies on several protocols and services working together to deliver information correctly.</p>
             </article>
 
             <article class="card">
-                <p class="artifact-meta">Cybersecurity • Account protection • Responsible use</p>
-                <h3>Personal Digital Safety Checklist</h3>
-                <ol class="artifact-checklist">
-                    <li>Verify the sender before opening links or attachments.</li>
-                    <li>Use a unique, strong password for every important account.</li>
-                    <li>Enable multi-factor authentication where available.</li>
-                    <li>Keep devices, browsers, and applications updated.</li>
-                    <li>Back up important data and report suspicious activity.</li>
-                </ol>
-                <p><strong>What I did:</strong> I summarized practical account, device, and information-protection habits that users can apply daily.</p>
-                <p><strong>What I learned:</strong> Cybersecurity is partly technical, but careful judgment and consistent behavior are equally important.</p>
+                <h3>2. Cybersecurity Essentials</h3>
+                <p class="source-activity"><strong>Source Activity:</strong> Weeks 7–8 — Cybersecurity Foundations | <strong>Type:</strong> Lesson-based summary | <strong>Skills:</strong> Threat awareness, secure habits, and data responsibility</p>
+                <ul class="artifact-list">
+                    <li>Confidentiality, integrity, and availability (CIA Triad)</li>
+                    <li>Malware and common cyber threats</li>
+                    <li>Social engineering and phishing attacks</li>
+                    <li>Symmetric and asymmetric encryption</li>
+                    <li>Strong passwords and multi-factor authentication</li>
+                    <li>Firewalls and defense-in-depth</li>
+                </ul>
+                <p><strong>What I did:</strong> I reviewed common security risks and the controls used to protect accounts and private data.</p>
+                <p><strong>What I learned:</strong> Protecting information requires both technical tools and responsible, informed behavior.</p>
+            </article>
+
+            <article class="card web-development-card">
+                <h3>CCCS 101 Personal Computing E-Portfolio</h3>
+                <p class="source-activity"><strong>Source Activity:</strong> CCCS 101 E-Portfolio Project | <strong>Type:</strong> Multi-page website | <strong>Skills:</strong> HTML5, CSS, accessibility, and version control</p>
+                <ul class="artifact-list">
+                    <li>Home page</li>
+                    <li>About page</li>
+                    <li>Projects page</li>
+                    <li>Computational thinking domain</li>
+                    <li>Networking and cybersecurity domain</li>
+                    <li>Reflections page</li>
+                    <li>Contact page</li>
+                </ul>
+                <p class="artifact-caption">The main pages included in this responsive personal computing portfolio.</p>
+                <p><strong>What I did:</strong> I developed this multi-page website using semantic HTML and a shared external stylesheet.</p>
+                <p><strong>What I learned:</strong> Semantic structure, organized CSS, Git tracking, and careful testing help make a website easier to build and maintain.</p>
+                <p><strong>Repository:</strong> <a href="https://github.com/rebolina-dot/cccs101-portfolio" target="_blank" rel="noopener noreferrer">View repository</a></p>
+                <p><strong>Published Website:</strong> <a href="index.html">View e-portfolio</a></p>
             </article>
         </div>
     </section>
+
+    <section class="project-group learning-outcomes">
+        <h2>Learning Outcomes</h2>
+        <p>Throughout these lessons and projects, I improved my understanding of computer systems, computational thinking, networking, cybersecurity, and web development. These experiences strengthened my problem-solving skills and helped me become more confident in explaining technical ideas and creating digital solutions.</p>
+    </section>
+
+    <dialog id="honors-pseudocode" class="artifact-dialog">
+        <div class="dialog-header">
+            <h2>Student Latin Honors Eligibility Checker - Pseudocode</h2>
+            <button type="button" class="dialog-close" aria-label="Close pseudocode">&times;</button>
+        </div>
+        <pre><code>BEGIN LatinHonorsChecker
+    READ student_name, gwa, credit_units, failing_count, has_violation
+
+    IF gwa &gt; 3.00 OR failing_count &gt; 0 THEN
+        SET academic_standing = "Disqualified / Non-Graduating"
+    ELSE IF has_violation == FALSE THEN
+        IF gwa &gt;= 1.00 AND gwa &lt;= 1.20 THEN
+            SET academic_standing = "Summa Cum Laude"
+        ELSE IF gwa &lt;= 1.45 THEN
+            SET academic_standing = "Magna Cum Laude"
+        ELSE IF gwa &lt;= 1.75 THEN
+            SET academic_standing = "Cum Laude"
+        ELSE
+            SET academic_standing = "Regular Graduation"
+        END IF
+    ELSE
+        IF gwa &lt;= 1.75 THEN
+            SET academic_standing = "Academic Distinction"
+        ELSE
+            SET academic_standing = "Regular Graduation"
+        END IF
+    END IF
+
+    PRINT academic_standing
+END</code></pre>
+    </dialog>
+
+    <dialog id="honors-trace" class="artifact-dialog">
+        <div class="dialog-header">
+            <h2>Student Latin Honors Eligibility Checker - Trace Table</h2>
+            <button type="button" class="dialog-close" aria-label="Close trace table">&times;</button>
+        </div>
+        <div class="table-wrap" tabindex="0">
+            <table>
+                <caption>PDF trace-table evidence</caption>
+                <thead><tr><th>Student Name</th><th>GWA</th><th>Failing Count</th><th>Has Violation</th><th>Evaluated Branch</th><th>Academic Standing</th></tr></thead>
+                <tbody>
+                    <tr><td>Mama</td><td>1.35</td><td>0</td><td>TRUE</td><td>Clean guard; violation; GWA &lt;= 1.75</td><td>Academic Distinction</td></tr>
+                    <tr><td>Papa</td><td>2.10</td><td>1</td><td>FALSE</td><td>GWA &gt; 3.00 OR failing count &gt; 0</td><td>Disqualified / Non-Graduating</td></tr>
+                    <tr><td>Ana</td><td>1.15</td><td>0</td><td>FALSE</td><td>Clean record; GWA 1.00-1.20</td><td>Summa Cum Laude</td></tr>
+                    <tr><td>Mark</td><td>1.60</td><td>0</td><td>FALSE</td><td>Clean record; GWA 1.46-1.75</td><td>Cum Laude</td></tr>
+                    <tr><td>Rex</td><td>2.50</td><td>0</td><td>TRUE</td><td>Violation; GWA 2.01-3.00</td><td>Regular Graduation</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </dialog>
+
+    <dialog id="billing-pseudocode" class="artifact-dialog">
+        <div class="dialog-header">
+            <h2>Municipality Water Billing System - Pseudocode</h2>
+            <button type="button" class="dialog-close" aria-label="Close pseudocode">&times;</button>
+        </div>
+        <pre><code>BEGIN WaterBilling
+    READ consumption, is_senior
+    SET BASE_FEE = 120.00
+    SET SURCHARGE = 35.00
+    SET tier1_charge = 0.00
+    SET tier2_charge = 0.00
+    SET tier3_charge = 0.00
+
+    IF consumption &gt; 35 THEN
+        SET tier3_charge = (consumption - 35) * 32.00
+        SET tier2_charge = 15 * 24.00
+        SET tier1_charge = 10 * 18.50
+    ELSE IF consumption &gt; 20 THEN
+        SET tier2_charge = (consumption - 20) * 24.00
+        SET tier1_charge = 10 * 18.50
+    ELSE IF consumption &gt; 10 THEN
+        SET tier1_charge = (consumption - 10) * 18.50
+    END IF
+
+    SET subtotal = BASE_FEE + tier1_charge + tier2_charge + tier3_charge
+
+    IF is_senior == TRUE THEN
+        SET discount = subtotal * 0.05
+    ELSE
+        SET discount = 0.00
+    END IF
+
+    SET total_bill = (subtotal - discount) + SURCHARGE
+    PRINT total_bill
+END</code></pre>
+    </dialog>
+
+    <dialog id="billing-trace" class="artifact-dialog">
+        <div class="dialog-header">
+            <h2>Municipality Water Billing System - Trace Table</h2>
+            <button type="button" class="dialog-close" aria-label="Close trace table">&times;</button>
+        </div>
+        <div class="table-wrap" tabindex="0">
+            <table>
+                <caption>PDF trace-table evidence</caption>
+                <thead><tr><th>Test</th><th>Consumption</th><th>Senior?</th><th>Base Fee</th><th>Tier 1</th><th>Tier 2</th><th>Tier 3</th><th>Subtotal</th><th>Discount</th><th>Surcharge</th><th>Total Bill</th></tr></thead>
+                <tbody>
+                    <tr><td>1</td><td>8 m3</td><td>FALSE</td><td>120.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>120.00</td><td>0.00</td><td>35.00</td><td>155.00</td></tr>
+                    <tr><td>2</td><td>28 m3</td><td>TRUE</td><td>120.00</td><td>185.00</td><td>192.00</td><td>0.00</td><td>497.00</td><td>24.85</td><td>35.00</td><td>507.15</td></tr>
+                    <tr><td>3</td><td>42 m3</td><td>FALSE</td><td>120.00</td><td>185.00</td><td>360.00</td><td>224.00</td><td>889.00</td><td>0.00</td><td>35.00</td><td>924.00</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </dialog>
+
+    <dialog id="water-pseudocode" class="artifact-dialog">
+        <div class="dialog-header">
+            <h2>12-Hour Water Level Warning System - Pseudocode</h2>
+            <button type="button" class="dialog-close" aria-label="Close pseudocode">&times;</button>
+        </div>
+        <pre><code>BEGIN
+    SET total = 0
+    SET peak = 0
+    SET criticalHours = 0
+    SET previousH = 0
+
+    FOR t = 1 TO 12
+        INPUT H
+        SET total = total + H
+
+        IF H &gt; peak THEN
+            SET peak = H
+        END IF
+
+        IF t &gt; 1 THEN
+            SET riseRate = H - previousH
+        ELSE
+            SET riseRate = 0
+        END IF
+
+        IF H &lt; 3.0 THEN
+            DISPLAY "STATUS: NORMAL (Green Light)"
+        ELSE IF H &lt; 5.0 THEN
+            DISPLAY "STATUS: ALERT (Yellow Light)"
+            DISPLAY "Hourly Rise Rate: ", riseRate
+        ELSE IF H &lt; 7.0 THEN
+            DISPLAY "STATUS: PRE-EVACUATION (Orange Light)"
+            DISPLAY "Sound pulsed warning siren"
+        ELSE
+            DISPLAY "STATUS: CRITICAL EVACUATION (Red Light)"
+            SET criticalHours = criticalHours + 1
+            DISPLAY "Activate continuous warning siren"
+        END IF
+
+        SET previousH = H
+    END FOR
+
+    SET average = total / 12
+    DISPLAY average, peak, criticalHours
+END</code></pre>
+    </dialog>
+
+    <dialog id="water-trace" class="artifact-dialog">
+        <div class="dialog-header">
+            <h2>12-Hour Water Level Warning System - Trace Table</h2>
+            <button type="button" class="dialog-close" aria-label="Close trace table">&times;</button>
+        </div>
+        <div class="table-wrap" tabindex="0">
+            <table>
+                <caption>PDF trace-table evidence</caption>
+                <thead><tr><th>Hour</th><th>Water Level</th><th>Status</th><th>Rise Rate</th><th>Total</th><th>Peak</th><th>Critical Hours</th></tr></thead>
+                <tbody>
+                    <tr><td>1</td><td>2.5 m</td><td>Normal</td><td>0.0 m</td><td>2.5 m</td><td>2.5 m</td><td>0</td></tr>
+                    <tr><td>2</td><td>3.5 m</td><td>Alert</td><td>1.0 m</td><td>6.0 m</td><td>3.5 m</td><td>0</td></tr>
+                    <tr><td>3</td><td>4.4 m</td><td>Alert</td><td>0.7 m</td><td>10.2 m</td><td>4.2 m</td><td>0</td></tr>
+                    <tr><td>4</td><td>5.4 m</td><td>Pre-Evacuation</td><td>1.2 m</td><td>15.6 m</td><td>5.4 m</td><td>0</td></tr>
+                    <tr><td>5</td><td>6.8 m</td><td>Pre-Evacuation</td><td>1.4 m</td><td>22.4 m</td><td>6.8 m</td><td>0</td></tr>
+                    <tr><td>6</td><td>7.2 m</td><td>Critical Evaluation</td><td>0.4 m</td><td>29.6 m</td><td>7.2 m</td><td>1</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </dialog>
 </main>
 
 <footer class="site-footer">
@@ -134,5 +359,20 @@ Decimal 66 = 01000010</code></pre>
     </div>
     <p>Built with semantic HTML5 and vanilla CSS.</p>
 </footer>
+<script>
+    document.querySelectorAll('[data-dialog]').forEach((button) => {
+        button.addEventListener('click', () => {
+            const dialog = document.getElementById(button.dataset.dialog);
+            if (dialog) dialog.showModal();
+        });
+    });
+
+    document.querySelectorAll('.artifact-dialog').forEach((dialog) => {
+        dialog.querySelector('.dialog-close').addEventListener('click', () => dialog.close());
+        dialog.addEventListener('click', (event) => {
+            if (event.target === dialog) dialog.close();
+        });
+    });
+</script>
 </body>
 </html>
